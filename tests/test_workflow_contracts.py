@@ -447,7 +447,8 @@ class WorkflowContractTests(unittest.TestCase):
     def test_scanner_matrix_pins_qlty_actions_to_full_sha(self) -> None:
         """Pin QLTY and PR creation actions to immutable full SHAs."""
         text = (ROOT / ".github" / "workflows" / "reusable-scanner-matrix.yml").read_text(encoding="utf-8")
-        self.assertIn("qltysh/qlty-action/install@0ff2178667bf8eb28ed0013a7ef54857a24d4056", text)
+        # v2.8.0 (upstream tag v2.8.0^{} resolves to this commit)
+        self.assertIn("qltysh/qlty-action/install@a46e29cfd54065ae8a2c6b1fd3446aed1b1a4257", text)
         self.assertIn(
             "matrix.lane == 'qlty_zero' || (matrix.lane == 'coverage' && steps.profile.outputs.qlty_coverage_files != '' && runner.os != 'Windows')",
             text,

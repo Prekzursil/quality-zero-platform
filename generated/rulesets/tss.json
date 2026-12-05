@@ -34,22 +34,16 @@
         "do_not_enforce_on_create": false,
         "required_status_checks": [
           {
-            "context": "verify (ubuntu-latest, py3.10)"
+            "context": "verify (ubuntu-latest, py3.15)"
           },
           {
-            "context": "verify (ubuntu-latest, py3.12)"
-          },
-          {
-            "context": "verify (windows-latest, py3.10)"
-          },
-          {
-            "context": "verify (windows-latest, py3.12)"
+            "context": "verify (windows-latest, py3.15)"
           },
           {
             "context": "quality / quality"
           },
           {
-            "context": "CodeQL / codeql"
+            "context": "Analyze (python)"
           }
         ],
         "strict_required_status_checks_policy": true

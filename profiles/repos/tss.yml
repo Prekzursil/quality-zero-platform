@@ -32,6 +32,8 @@ enabled_scanners:
   sentry: false
   qlty: false
 coverage:
+  setup:
+    python: '3.15'
   min_percent: 100.0
   branch_min_percent: 100.0
   assert_mode:

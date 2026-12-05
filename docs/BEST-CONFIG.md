@@ -221,7 +221,8 @@ The strong shapes, as measured on 2026-10-24 and re-confirmed green in the
 |------|----------------------------|
 | env-inspector | `quality / quality`, `CodeQL` |
 | fractal-darkroom | `ci-green`, `quality / quality`, `CodeQL` |
-| tss / tsis-agent-evaluation | own `verify (<os>, <py>)` matrix (4 cells), `quality / quality`, `CodeQL / codeql` |
+| tss | own `verify (<os>, <py>)` matrix (4 cells), `quality / quality`, `CodeQL / codeql` |
+| tsis-agent-evaluation | own `verify (<os>, py3.15)` matrix (2 cells, since 2026-12-05), `quality / quality`, `Analyze (python)` (its own CodeQL workflow since 2026-11-03) |
 | llm-anthology | own `tests` matrix (7 cells), packaged-artifact smoke jobs, `analyze (python)` + `analyze (javascript-typescript)`, cockpit jobs |
 
 - **Enforcement order (never deadlocks a repo):** (1) governance-files PR

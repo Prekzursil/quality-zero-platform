@@ -49,7 +49,7 @@
             "context": "quality / quality"
           },
           {
-            "context": "CodeQL / codeql"
+            "context": "Analyze (python)"
           }
         ],
         "strict_required_status_checks_policy": true

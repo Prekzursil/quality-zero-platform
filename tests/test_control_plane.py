@@ -41,7 +41,8 @@ class ControlPlaneTests(unittest.TestCase, ControlPlaneAssertions):
         lean absolute members (phase2-wave3), then 21 -> 27 when the
         2026-11-02 wave enrolled pbinfo-scrape, bilbo-app,
         abbyy-finereader-ocr-mcp, omniaudit-mcp, grace-iberlef-2026 and
-        fractal-darkroom-research as lean members.
+        fractal-darkroom-research as lean members, then 27 -> 28 when
+        age-sp-cheat-panels was enrolled as a lean absolute member (phase2-wave4).
 
         The bare count is kept so an accidental deletion is still caught, but it is
         paired with the inventory-to-profile invariant. A count alone cannot tell a
@@ -49,7 +50,7 @@ class ControlPlaneTests(unittest.TestCase, ControlPlaneAssertions):
         until the assertion means nothing.
         """
         inventory = load_inventory(ROOT / "inventory" / "repos.yml")
-        self.assertEqual(len(inventory["repos"]), 27)
+        self.assertEqual(len(inventory["repos"]), 28)
 
         # Every enrolled repo must have a profile, and every profile must be
         # enrolled. This is the failure a stale membership row actually produces.

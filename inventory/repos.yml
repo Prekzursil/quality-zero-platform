@@ -135,3 +135,8 @@ repos:
     rollout: observe
     default_branch: main
     notes: Lean member (PRIVATE evidence repo, no CodeQL - gitleaks+opengrep lanes are its controls). Enrolled 2026-11-02 wave; tools/ at 100% line+branch enforced by .coveragerc; experiments/ is the byte-exact record, excluded by name and gated by its own research-ci.
+  - slug: Prekzursil/age-sp-cheat-panels
+    profile: age-sp-cheat-panels
+    rollout: phase2-wave4
+    default_branch: main
+    notes: 'Lean member (public, Python-only): AoE3 DE + AoM Retold single-player cheat data mods built by a stdlib-only generator; ruleset models ci-green + quality / quality + the in-repo fail-closed CodeQL job; coverage repo-enforced; onboarded straight to absolute.'

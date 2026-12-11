@@ -73,7 +73,7 @@ jobs:
             --repo-root "$REPO_ROOT" \
             --path "$STORYBOOK_DIR"
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "20"
           # No implicit npm cache: deterministic installs, nothing a PR run can seed.
@@ -85,7 +85,7 @@ jobs:
 
       - name: Run Chromatic
         id: chromatic
-        uses: chromaui/action@25d2d37fcbe164dfbf5479a432fbd73d03bae733  # v11 — pinned per §A.2.4
+        uses: chromaui/action@2bf39c5491a49e013e1be4f110a28999b2057601  # v11 — pinned per §A.2.4
         with:
           projectToken: ${{ secrets.CHROMATIC_PROJECT_TOKEN }}
           buildScriptName: ${{ inputs.storybook_build_script }}

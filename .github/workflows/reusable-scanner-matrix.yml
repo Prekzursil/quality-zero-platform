@@ -166,7 +166,7 @@ jobs:
           PACKAGES_JSON: ${{ steps.profile.outputs.coverage_system_packages_json }}
       - name: Set up Node
         if: matrix.lane == 'coverage' && steps.profile.outputs.coverage_node_version != ''
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: ${{ steps.profile.outputs.coverage_node_version }}
           # No implicit npm cache: deterministic installs, nothing a PR run can seed.
@@ -192,7 +192,7 @@ jobs:
         uses: dtolnay/rust-toolchain@631a55b12751854ce901bb631d5902ceb48146f7
       - name: Install Qlty CLI
         if: steps.profile.outputs.qlty_enabled == 'true' && (matrix.lane == 'qlty_zero' || (matrix.lane == 'coverage' && steps.profile.outputs.qlty_coverage_files != '' && runner.os != 'Windows'))
-        uses: qltysh/qlty-action/install@a46e29cfd54065ae8a2c6b1fd3446aed1b1a4257
+        uses: qltysh/qlty-action/install@56bee2d751c94b7bd8de22f64c9b5f398048e13f
       - name: Run selected lane
         shell: bash
         env:
